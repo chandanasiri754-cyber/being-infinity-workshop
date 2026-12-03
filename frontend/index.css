@@ -8,7 +8,20 @@ h1{
     border-color: black;
     overflow: hidden;
     width: 400px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
 }
 .card img{
     width: 100%;
+
+}
+.card button{
+    padding: 10px;
+    width: 70%;
+    margin-bottom: 15px;
+}
+.card button:hover{
+    background-color: lightblue;
+    cursor: pointer;
 }
