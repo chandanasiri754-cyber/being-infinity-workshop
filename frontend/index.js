@@ -11,7 +11,6 @@ var users = [
     }
 ]
 
-
 var curId=0;
 function toggleUser(id){
     curId = id;
